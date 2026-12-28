@@ -1,0 +1,12 @@
+# Build output
+/dist/
+/build/
+/helper/target/
+/*.exe
+*.syso
+
+# Local credentials and exported identities
+*.p12
+*.pfx
+*.mobileprovision
+.env
